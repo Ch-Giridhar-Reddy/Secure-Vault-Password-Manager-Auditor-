@@ -1,8 +1,6 @@
 # SecureVault: A Password Manager and Security Auditor in C
 
-**Course:** Programming in C (`1BPIC105/205`) — BMS Institute of Technology & Management (VTU)  
-**Assessment:** Continuous Comprehensive Assessment (CCA) — Progressive Problem-Solving and Application Development  
-**Team:** Individual
+
 
 ## Problem Statement
 
